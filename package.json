@@ -1,0 +1,11 @@
+{
+  "name": "politics-the-game",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "node server/src/game/seed.js",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "test": "npm --prefix server test"
+  }
+}

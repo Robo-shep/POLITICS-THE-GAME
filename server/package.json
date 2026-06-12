@@ -1,0 +1,27 @@
+{
+  "name": "politics-the-game-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/game/seed.js",
+    "checkpoint:m2": "node scripts/m2-checkpoint.js",
+    "checkpoint:m3": "node scripts/m3-checkpoint.js",
+    "checkpoint:m4": "node scripts/m4-checkpoint.js",
+    "checkpoint:m5": "node scripts/m5-checkpoint.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.0",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.3"
+  }
+}

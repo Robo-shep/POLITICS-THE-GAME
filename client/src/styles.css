@@ -1,0 +1,304 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #16181d;
+  color: #e8e8e8;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.5rem;
+}
+
+button {
+  background: #3b8ea5;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #444;
+  cursor: not-allowed;
+}
+
+button.link {
+  background: none;
+  color: #7db8c9;
+  text-decoration: underline;
+  padding: 0.2rem;
+}
+
+input,
+select {
+  background: #0e1013;
+  color: #e8e8e8;
+  border: 1px solid #3a3f47;
+  border-radius: 4px;
+  padding: 0.45rem;
+  font-size: 0.95rem;
+  width: 100%;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-size: 0.9rem;
+}
+
+.centered {
+  max-width: 26rem;
+  margin: 10vh auto;
+  text-align: center;
+}
+
+.panel {
+  background: #1f2228;
+  border: 1px solid #3a3f47;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.auth-form button {
+  width: 100%;
+  margin-top: 0.4rem;
+}
+
+.join-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.error {
+  color: #ff7b6b;
+}
+
+.ok {
+  color: #8fd14f;
+}
+
+.muted {
+  color: #9aa3ad;
+  font-size: 0.85rem;
+}
+
+.room-code {
+  background: #0e1013;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  letter-spacing: 0.15em;
+}
+
+.chip {
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  margin-right: 0.45rem;
+}
+
+/* ---- Lobby ---- */
+
+.lobby {
+  max-width: 60rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.lobby-grid {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 1.5rem;
+}
+
+.roster {
+  list-style: none;
+  padding: 0;
+}
+
+.roster li {
+  margin-bottom: 0.4rem;
+}
+
+.compass-svg {
+  width: 100%;
+  cursor: crosshair;
+  border-radius: 8px;
+}
+
+.compass-bg {
+  fill: #1f2228;
+  stroke: #3a3f47;
+}
+
+.compass-axis {
+  stroke: #3a3f47;
+  stroke-width: 1;
+}
+
+.compass-label {
+  fill: #9aa3ad;
+  font-size: 10px;
+}
+
+.compass-spread {
+  fill: rgba(228, 87, 46, 0.08);
+  stroke: rgba(228, 87, 46, 0.4);
+  stroke-dasharray: 4 3;
+}
+
+.compass-pick {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+.compass-sliders label {
+  margin-top: 0.4rem;
+}
+
+/* ---- Match ---- */
+
+.match {
+  max-width: 75rem;
+  margin: 1rem auto;
+  padding: 0 1rem;
+}
+
+.match-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  margin-bottom: 0.8rem;
+}
+
+.match-grid {
+  display: grid;
+  grid-template-columns: 1fr 22rem;
+  gap: 1rem;
+  align-items: start;
+}
+
+.locations {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+  gap: 1rem;
+}
+
+.location-card h3 {
+  margin-bottom: 0.2rem;
+}
+
+.dev-bar,
+.support-track {
+  background: #0e1013;
+  border-radius: 3px;
+  height: 0.5rem;
+  overflow: hidden;
+}
+
+.dev-bar {
+  margin: 0.4rem 0 0.7rem;
+}
+
+.dev-bar > div {
+  height: 100%;
+  background: #c9a227;
+}
+
+.support-row {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr 3.2rem;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.3rem;
+  font-size: 0.85rem;
+}
+
+.support-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.support-fill {
+  height: 100%;
+}
+
+.support-pct {
+  text-align: right;
+}
+
+.currencies {
+  display: flex;
+  gap: 2rem;
+  font-size: 1.3rem;
+}
+
+.currency-label {
+  display: block;
+  font-size: 0.8rem;
+  color: #9aa3ad;
+}
+
+.seat-bar {
+  display: flex;
+  height: 1.1rem;
+  background: #0e1013;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.6rem;
+}
+
+.legend {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.legend li {
+  margin-bottom: 0.25rem;
+}
+
+.notices {
+  list-style: none;
+  padding: 0.6rem 1rem;
+  background: #3a2a1a;
+  border: 1px solid #7a5230;
+  border-radius: 6px;
+}
+
+.banner {
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.winner-banner {
+  background: #1f3322;
+  border: 1px solid #2e7d32;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 56rem) {
+  .lobby-grid,
+  .match-grid {
+    grid-template-columns: 1fr;
+  }
+}
